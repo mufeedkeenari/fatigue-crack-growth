@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fatigue-crack-growth"
+version = "0.1.0"
+description = "Reproducible analysis of multi-laboratory 316L fatigue crack growth measurements"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26", "matplotlib>=3.8"]
+
+[project.scripts]
+fatigue-growth = "fatigue_growth.study:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
