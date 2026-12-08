@@ -55,3 +55,9 @@ The comparison is specific to the selected 316L geometry, load range and measure
 The experimental data are from Langlois et al. (2020), [Zenodo v2, DOI 10.5281/zenodo.3891441](https://zenodo.org/records/3891441), under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The accompanying study is published in [*Engineering Fracture Mechanics*, 235, 107157](https://doi.org/10.1016/j.engfracmech.2020.107157).
 
 The figure adapts the deposited data through position alignment, filtering for log-scale display, and a new cross-laboratory analysis. The experimental measurements and published curves are credited to the original study.
+
+## Software license
+
+The repository owner's original software and documentation are licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE). Use of that material outside the permitted purposes requires separate permission from the owner.
+
+Langlois et al.'s experimental traces and published growth curves remain available under CC BY 4.0.
