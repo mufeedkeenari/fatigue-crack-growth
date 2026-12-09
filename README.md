@@ -1,6 +1,6 @@
 # Fatigue crack growth in perforated 316L stainless steel
 
-This Python package reproduces published crack growth curves from a multi-laboratory 316L stainless steel study and asks how well a Paris-type growth law transfers to a different laboratory. It aligns crack growth rate and stress intensity measurements by crack-tip position, checks the reconstructed curves against the published data, and compares three models by holding out one laboratory at a time.
+As a fatigue crack approaches a hole, the stress intensity at its tip can depart from the value calculated for a straight edge crack. I matched growth rate and stress intensity by crack-tip position in published 316L steel measurements. That let me fit the same Paris-type law with each estimate and test it on a laboratory left out of the fit.
 
 ![Reconstructed crack growth curves at two nominal loads and model error for each held-out laboratory](docs/fatigue-growth.png)
 
